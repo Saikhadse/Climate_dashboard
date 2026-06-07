@@ -1,0 +1,593 @@
+Year,Region,Avg_Temp_C
+1950,Arctic,-15.0
+1951,Arctic,-14.58
+1952,Arctic,-14.81
+1953,Arctic,-14.8
+1954,Arctic,-14.31
+1955,Arctic,-14.72
+1956,Arctic,-14.41
+1957,Arctic,-14.31
+1958,Arctic,-14.63
+1959,Arctic,-13.88
+1960,Arctic,-14.27
+1961,Arctic,-14.42
+1962,Arctic,-13.83
+1963,Arctic,-14.32
+1964,Arctic,-13.87
+1965,Arctic,-13.8
+1966,Arctic,-13.29
+1967,Arctic,-13.45
+1968,Arctic,-13.57
+1969,Arctic,-13.15
+1970,Arctic,-12.84
+1971,Arctic,-13.1
+1972,Arctic,-13.24
+1973,Arctic,-13.68
+1974,Arctic,-13.51
+1975,Arctic,-13.12
+1976,Arctic,-13.16
+1977,Arctic,-12.91
+1978,Arctic,-12.74
+1979,Arctic,-12.47
+1980,Arctic,-12.63
+1981,Arctic,-12.33
+1982,Arctic,-12.41
+1983,Arctic,-13.15
+1984,Arctic,-12.66
+1985,Arctic,-12.26
+1986,Arctic,-12.6
+1987,Arctic,-11.8
+1988,Arctic,-11.35
+1989,Arctic,-11.39
+1990,Arctic,-11.89
+1991,Arctic,-11.12
+1992,Arctic,-11.58
+1993,Arctic,-11.69
+1994,Arctic,-11.73
+1995,Arctic,-11.52
+1996,Arctic,-11.48
+1997,Arctic,-11.17
+1998,Arctic,-11.1
+1999,Arctic,-11.08
+2000,Arctic,-10.83
+2001,Arctic,-10.44
+2002,Arctic,-10.46
+2003,Arctic,-11.35
+2004,Arctic,-11.7
+2005,Arctic,-10.23
+2006,Arctic,-11.07
+2007,Arctic,-10.53
+2008,Arctic,-10.83
+2009,Arctic,-11.0
+2010,Arctic,-9.98
+2011,Arctic,-9.82
+2012,Arctic,-10.27
+2013,Arctic,-11.0
+2014,Arctic,-10.1
+2015,Arctic,-9.64
+2016,Arctic,-10.31
+2017,Arctic,-9.57
+2018,Arctic,-9.57
+2019,Arctic,-9.25
+2020,Arctic,-9.35
+2021,Arctic,-9.71
+2022,Arctic,-8.76
+2023,Arctic,-9.22
+1950,North America,7.99
+1951,North America,7.65
+1952,North America,7.87
+1953,North America,7.71
+1954,North America,8.02
+1955,North America,8.79
+1956,North America,7.58
+1957,North America,7.51
+1958,North America,8.76
+1959,North America,8.11
+1960,North America,7.95
+1961,North America,8.66
+1962,North America,8.02
+1963,North America,9.02
+1964,North America,8.58
+1965,North America,8.13
+1966,North America,9.21
+1967,North America,8.13
+1968,North America,8.69
+1969,North America,8.54
+1970,North America,8.96
+1971,North America,9.09
+1972,North America,8.5
+1973,North America,8.2
+1974,North America,8.71
+1975,North America,8.28
+1976,North America,9.38
+1977,North America,8.65
+1978,North America,8.47
+1979,North America,8.71
+1980,North America,8.12
+1981,North America,8.29
+1982,North America,9.18
+1983,North America,8.46
+1984,North America,8.33
+1985,North America,8.98
+1986,North America,9.27
+1987,North America,9.1
+1988,North America,9.23
+1989,North America,8.56
+1990,North America,8.31
+1991,North America,9.5
+1992,North America,8.79
+1993,North America,8.85
+1994,North America,9.5
+1995,North America,9.21
+1996,North America,9.19
+1997,North America,9.9
+1998,North America,8.8
+1999,North America,9.45
+2000,North America,9.12
+2001,North America,9.23
+2002,North America,9.76
+2003,North America,9.37
+2004,North America,9.4
+2005,North America,9.64
+2006,North America,9.09
+2007,North America,8.92
+2008,North America,8.86
+2009,North America,8.51
+2010,North America,10.14
+2011,North America,8.9
+2012,North America,9.28
+2013,North America,9.28
+2014,North America,9.53
+2015,North America,9.76
+2016,North America,9.8
+2017,North America,9.24
+2018,North America,9.43
+2019,North America,9.63
+2020,North America,9.44
+2021,North America,10.2
+2022,North America,9.78
+2023,North America,9.9
+1950,Europe,9.27
+1951,Europe,9.49
+1952,Europe,9.12
+1953,Europe,8.56
+1954,Europe,9.26
+1955,Europe,8.86
+1956,Europe,8.94
+1957,Europe,9.41
+1958,Europe,9.7
+1959,Europe,9.23
+1960,Europe,9.37
+1961,Europe,9.96
+1962,Europe,9.4
+1963,Europe,10.37
+1964,Europe,9.58
+1965,Europe,8.67
+1966,Europe,9.7
+1967,Europe,9.58
+1968,Europe,9.97
+1969,Europe,9.74
+1970,Europe,9.44
+1971,Europe,9.04
+1972,Europe,9.47
+1973,Europe,9.23
+1974,Europe,9.37
+1975,Europe,9.86
+1976,Europe,10.32
+1977,Europe,9.83
+1978,Europe,9.22
+1979,Europe,9.9
+1980,Europe,10.23
+1981,Europe,9.53
+1982,Europe,9.75
+1983,Europe,9.83
+1984,Europe,9.54
+1985,Europe,10.13
+1986,Europe,9.85
+1987,Europe,10.09
+1988,Europe,9.6
+1989,Europe,9.8
+1990,Europe,10.29
+1991,Europe,9.88
+1992,Europe,10.74
+1993,Europe,9.92
+1994,Europe,10.19
+1995,Europe,10.5
+1996,Europe,9.58
+1997,Europe,9.47
+1998,Europe,9.59
+1999,Europe,10.73
+2000,Europe,10.03
+2001,Europe,11.3
+2002,Europe,10.07
+2003,Europe,10.4
+2004,Europe,10.97
+2005,Europe,11.18
+2006,Europe,11.22
+2007,Europe,10.91
+2008,Europe,10.86
+2009,Europe,10.71
+2010,Europe,10.81
+2011,Europe,10.3
+2012,Europe,10.22
+2013,Europe,10.57
+2014,Europe,10.53
+2015,Europe,10.44
+2016,Europe,10.93
+2017,Europe,11.06
+2018,Europe,10.74
+2019,Europe,11.32
+2020,Europe,10.29
+2021,Europe,10.7
+2022,Europe,10.51
+2023,Europe,10.08
+1950,Asia,11.97
+1951,Asia,11.98
+1952,Asia,12.66
+1953,Asia,12.34
+1954,Asia,11.7
+1955,Asia,12.88
+1956,Asia,12.66
+1957,Asia,12.43
+1958,Asia,12.13
+1959,Asia,11.87
+1960,Asia,12.13
+1961,Asia,12.74
+1962,Asia,13.09
+1963,Asia,12.98
+1964,Asia,12.2
+1965,Asia,11.97
+1966,Asia,12.5
+1967,Asia,11.77
+1968,Asia,12.63
+1969,Asia,12.47
+1970,Asia,12.37
+1971,Asia,11.95
+1972,Asia,12.82
+1973,Asia,12.43
+1974,Asia,12.2
+1975,Asia,11.55
+1976,Asia,12.72
+1977,Asia,13.46
+1978,Asia,13.45
+1979,Asia,12.63
+1980,Asia,12.6
+1981,Asia,13.06
+1982,Asia,12.5
+1983,Asia,13.04
+1984,Asia,13.26
+1985,Asia,13.47
+1986,Asia,12.97
+1987,Asia,12.95
+1988,Asia,12.71
+1989,Asia,12.76
+1990,Asia,13.03
+1991,Asia,13.29
+1992,Asia,13.54
+1993,Asia,12.88
+1994,Asia,13.83
+1995,Asia,13.15
+1996,Asia,13.28
+1997,Asia,13.02
+1998,Asia,12.37
+1999,Asia,13.73
+2000,Asia,13.69
+2001,Asia,13.32
+2002,Asia,13.48
+2003,Asia,13.69
+2004,Asia,12.89
+2005,Asia,13.33
+2006,Asia,13.89
+2007,Asia,13.09
+2008,Asia,13.74
+2009,Asia,13.11
+2010,Asia,13.87
+2011,Asia,13.69
+2012,Asia,13.09
+2013,Asia,14.23
+2014,Asia,13.5
+2015,Asia,13.5
+2016,Asia,13.93
+2017,Asia,14.34
+2018,Asia,13.5
+2019,Asia,13.96
+2020,Asia,14.13
+2021,Asia,14.27
+2022,Asia,14.09
+2023,Asia,13.9
+1950,Africa,23.67
+1951,Africa,24.05
+1952,Africa,23.61
+1953,Africa,22.89
+1954,Africa,24.25
+1955,Africa,24.46
+1956,Africa,23.17
+1957,Africa,23.74
+1958,Africa,24.41
+1959,Africa,25.0
+1960,Africa,24.21
+1961,Africa,23.93
+1962,Africa,24.17
+1963,Africa,24.81
+1964,Africa,24.02
+1965,Africa,23.98
+1966,Africa,24.13
+1967,Africa,23.96
+1968,Africa,24.41
+1969,Africa,25.03
+1970,Africa,24.53
+1971,Africa,24.32
+1972,Africa,24.32
+1973,Africa,23.83
+1974,Africa,24.83
+1975,Africa,24.47
+1976,Africa,24.45
+1977,Africa,25.82
+1978,Africa,24.68
+1979,Africa,24.28
+1980,Africa,24.43
+1981,Africa,25.08
+1982,Africa,24.69
+1983,Africa,24.08
+1984,Africa,25.05
+1985,Africa,24.43
+1986,Africa,25.47
+1987,Africa,25.17
+1988,Africa,24.58
+1989,Africa,25.29
+1990,Africa,24.83
+1991,Africa,25.16
+1992,Africa,25.03
+1993,Africa,24.52
+1994,Africa,24.62
+1995,Africa,25.31
+1996,Africa,24.79
+1997,Africa,24.78
+1998,Africa,24.58
+1999,Africa,25.15
+2000,Africa,25.83
+2001,Africa,24.59
+2002,Africa,25.05
+2003,Africa,25.62
+2004,Africa,25.05
+2005,Africa,25.28
+2006,Africa,24.7
+2007,Africa,25.31
+2008,Africa,25.09
+2009,Africa,25.57
+2010,Africa,25.67
+2011,Africa,26.26
+2012,Africa,25.47
+2013,Africa,25.39
+2014,Africa,25.36
+2015,Africa,25.16
+2016,Africa,25.46
+2017,Africa,25.22
+2018,Africa,25.43
+2019,Africa,25.91
+2020,Africa,25.0
+2021,Africa,25.88
+2022,Africa,25.97
+2023,Africa,25.41
+1950,South America,19.15
+1951,South America,19.77
+1952,South America,20.55
+1953,South America,20.04
+1954,South America,19.67
+1955,South America,19.89
+1956,South America,20.44
+1957,South America,20.34
+1958,South America,20.05
+1959,South America,20.02
+1960,South America,20.02
+1961,South America,19.83
+1962,South America,20.86
+1963,South America,20.11
+1964,South America,20.74
+1965,South America,20.88
+1966,South America,20.69
+1967,South America,20.13
+1968,South America,20.49
+1969,South America,20.33
+1970,South America,20.0
+1971,South America,20.51
+1972,South America,19.92
+1973,South America,20.89
+1974,South America,20.25
+1975,South America,20.53
+1976,South America,20.58
+1977,South America,20.38
+1978,South America,20.74
+1979,South America,20.33
+1980,South America,20.89
+1981,South America,20.02
+1982,South America,20.63
+1983,South America,21.37
+1984,South America,20.21
+1985,South America,20.36
+1986,South America,20.85
+1987,South America,20.74
+1988,South America,20.82
+1989,South America,20.9
+1990,South America,20.97
+1991,South America,21.18
+1992,South America,20.92
+1993,South America,20.68
+1994,South America,21.06
+1995,South America,21.57
+1996,South America,20.77
+1997,South America,20.46
+1998,South America,21.31
+1999,South America,20.83
+2000,South America,20.03
+2001,South America,21.26
+2002,South America,20.72
+2003,South America,20.92
+2004,South America,21.1
+2005,South America,21.07
+2006,South America,21.29
+2007,South America,20.85
+2008,South America,21.25
+2009,South America,20.96
+2010,South America,21.38
+2011,South America,21.34
+2012,South America,20.74
+2013,South America,21.57
+2014,South America,20.94
+2015,South America,21.49
+2016,South America,21.33
+2017,South America,21.94
+2018,South America,21.13
+2019,South America,21.1
+2020,South America,21.25
+2021,South America,21.16
+2022,South America,21.62
+2023,South America,20.67
+1950,Australia/Oceania,21.58
+1951,Australia/Oceania,21.59
+1952,Australia/Oceania,22.42
+1953,Australia/Oceania,22.75
+1954,Australia/Oceania,22.04
+1955,Australia/Oceania,22.04
+1956,Australia/Oceania,22.15
+1957,Australia/Oceania,22.61
+1958,Australia/Oceania,21.8
+1959,Australia/Oceania,22.28
+1960,Australia/Oceania,22.6
+1961,Australia/Oceania,22.43
+1962,Australia/Oceania,22.33
+1963,Australia/Oceania,22.67
+1964,Australia/Oceania,21.21
+1965,Australia/Oceania,22.59
+1966,Australia/Oceania,22.07
+1967,Australia/Oceania,21.62
+1968,Australia/Oceania,22.58
+1969,Australia/Oceania,22.95
+1970,Australia/Oceania,22.37
+1971,Australia/Oceania,22.82
+1972,Australia/Oceania,23.11
+1973,Australia/Oceania,23.01
+1974,Australia/Oceania,23.16
+1975,Australia/Oceania,22.82
+1976,Australia/Oceania,22.58
+1977,Australia/Oceania,21.93
+1978,Australia/Oceania,22.49
+1979,Australia/Oceania,22.27
+1980,Australia/Oceania,23.5
+1981,Australia/Oceania,22.58
+1982,Australia/Oceania,22.72
+1983,Australia/Oceania,22.91
+1984,Australia/Oceania,22.73
+1985,Australia/Oceania,23.41
+1986,Australia/Oceania,22.51
+1987,Australia/Oceania,22.85
+1988,Australia/Oceania,22.5
+1989,Australia/Oceania,22.29
+1990,Australia/Oceania,22.6
+1991,Australia/Oceania,22.85
+1992,Australia/Oceania,22.71
+1993,Australia/Oceania,22.63
+1994,Australia/Oceania,22.36
+1995,Australia/Oceania,22.91
+1996,Australia/Oceania,22.36
+1997,Australia/Oceania,23.29
+1998,Australia/Oceania,23.04
+1999,Australia/Oceania,22.45
+2000,Australia/Oceania,22.93
+2001,Australia/Oceania,22.77
+2002,Australia/Oceania,23.22
+2003,Australia/Oceania,23.65
+2004,Australia/Oceania,22.38
+2005,Australia/Oceania,23.2
+2006,Australia/Oceania,23.11
+2007,Australia/Oceania,23.47
+2008,Australia/Oceania,23.3
+2009,Australia/Oceania,22.94
+2010,Australia/Oceania,23.13
+2011,Australia/Oceania,22.96
+2012,Australia/Oceania,23.73
+2013,Australia/Oceania,23.33
+2014,Australia/Oceania,24.1
+2015,Australia/Oceania,23.34
+2016,Australia/Oceania,23.1
+2017,Australia/Oceania,22.8
+2018,Australia/Oceania,22.71
+2019,Australia/Oceania,22.82
+2020,Australia/Oceania,23.58
+2021,Australia/Oceania,23.69
+2022,Australia/Oceania,22.88
+2023,Australia/Oceania,23.89
+1950,Antarctica,-30.19
+1951,Antarctica,-29.9
+1952,Antarctica,-29.27
+1953,Antarctica,-29.51
+1954,Antarctica,-29.93
+1955,Antarctica,-30.13
+1956,Antarctica,-30.59
+1957,Antarctica,-29.97
+1958,Antarctica,-29.72
+1959,Antarctica,-29.99
+1960,Antarctica,-29.6
+1961,Antarctica,-29.47
+1962,Antarctica,-29.55
+1963,Antarctica,-29.68
+1964,Antarctica,-29.3
+1965,Antarctica,-29.15
+1966,Antarctica,-29.72
+1967,Antarctica,-28.67
+1968,Antarctica,-29.23
+1969,Antarctica,-29.14
+1970,Antarctica,-28.82
+1971,Antarctica,-28.96
+1972,Antarctica,-28.63
+1973,Antarctica,-28.85
+1974,Antarctica,-29.16
+1975,Antarctica,-28.73
+1976,Antarctica,-29.29
+1977,Antarctica,-28.74
+1978,Antarctica,-28.75
+1979,Antarctica,-28.78
+1980,Antarctica,-28.7
+1981,Antarctica,-29.36
+1982,Antarctica,-28.78
+1983,Antarctica,-28.48
+1984,Antarctica,-28.41
+1985,Antarctica,-28.84
+1986,Antarctica,-27.87
+1987,Antarctica,-28.68
+1988,Antarctica,-27.9
+1989,Antarctica,-28.07
+1990,Antarctica,-28.46
+1991,Antarctica,-27.44
+1992,Antarctica,-28.59
+1993,Antarctica,-27.7
+1994,Antarctica,-27.62
+1995,Antarctica,-28.24
+1996,Antarctica,-27.37
+1997,Antarctica,-27.99
+1998,Antarctica,-27.72
+1999,Antarctica,-27.69
+2000,Antarctica,-27.8
+2001,Antarctica,-27.38
+2002,Antarctica,-27.34
+2003,Antarctica,-28.31
+2004,Antarctica,-27.05
+2005,Antarctica,-28.19
+2006,Antarctica,-27.07
+2007,Antarctica,-26.98
+2008,Antarctica,-27.83
+2009,Antarctica,-27.51
+2010,Antarctica,-27.74
+2011,Antarctica,-27.34
+2012,Antarctica,-27.33
+2013,Antarctica,-26.85
+2014,Antarctica,-26.6
+2015,Antarctica,-26.52
+2016,Antarctica,-27.25
+2017,Antarctica,-27.07
+2018,Antarctica,-27.61
+2019,Antarctica,-27.22
+2020,Antarctica,-26.46
+2021,Antarctica,-26.16
+2022,Antarctica,-27.25
+2023,Antarctica,-26.95
